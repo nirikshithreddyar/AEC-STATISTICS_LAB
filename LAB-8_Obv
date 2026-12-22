@@ -1,0 +1,92 @@
+LAB 8 – Time Series Analysis and Forecasting
+1. Time Series Decomposition
+Input:
+- Start year = 2018
+- Number of observations = 72 months
+- Trend = 0.8
+- Seasonal period = 12 months
+Output:
+- Trend range = 106.23 to 152.61
+- Seasonal minimum = -20.69
+- Residual standard deviation = 3.7521
+Observations:
+- Time series decomposition separates data into trend, seasonal and residual components.
+- The trend shows an overall increase in the data over time.
+- The seasonal component shows a repeating yearly pattern.
+- The residual component represents random variations that cannot be explained by trend and seasonality.
+2. Moving Average
+Output:
+- MA(3) RMSE = 7.8077
+- MA(6) RMSE = 14.5240
+- MA(12) RMSE = 14.5975
+Observations:
+- Moving average is used to smooth fluctuations in time series data.
+- A smaller moving average window reacts faster to changes.
+- A larger window produces smoother values.
+- MA(3) gives the lowest RMSE among the three methods.
+3. Exponential Smoothing
+Output:
+
+- Holt-Winters Additive RMSE = 4.0972
+
+Observations:
+- Exponential smoothing is used to predict future values by giving more importance to recent observations.
+- The Holt-Winters method considers both trend and seasonality.
+- The RMSE of 4.0972 indicates a relatively small prediction error.
+- It is suitable for data containing trend and seasonal patterns.
+4. Stationarity Test (ADF Test)
+Output:
+
+- Original Time Series:
+- ADF Statistic = 1.5265
+- p-value = 0.9976
+- Result: NOT Stationary
+- First Difference:
+- ADF Statistic = -8.6544
+- p-value = 0.0000
+- Result: Stationary
+Observations:
+- The ADF test checks whether a time series is stationary.
+- The original data is not stationary because its p-value is greater than 0.05.
+- After first differencing, the p-value becomes less than 0.05.
+- Therefore, the differenced data is stationary.
+5. ACF and PACF Plots
+Observations:
+- ACF shows the correlation between observations and their previous values.
+- PACF shows the direct correlation between observations at different time lags.
+- These plots help identify suitable parameters for ARIMA models.
+- They are useful for understanding patterns and selecting the model order.
+6. ARIMA Model and Forecasting
+Input:
+- Training data = First 60 months
+- Testing data = Last 12 months
+- ARIMA order = (1,1,1)
+- Seasonal order = (1,1,1,12)
+Output:
+- AIC = 307.3881
+- BIC = 316.6389
+- RMSE = 4.4579
+- MAPE = 2.48%
+Observations:
+- ARIMA is used to analyze time series data and forecast future values.
+- The model uses past observations and their differences to make predictions.
+- The RMSE of 4.4579 indicates a small prediction error.
+- The MAPE of 2.48% indicates that the forecast is close to the actual values.
+- The model gives a reasonably good forecasting performance.
+7. Graph Observations
+Graph 1 – Time Series Decomposition:
+- The graph shows the original data, trend, seasonal and residual components.
+- The trend shows an increasing pattern.
+- The seasonal component shows repeating yearly variations.
+- The residual component shows random fluctuations.
+Graph 2 – ACF and PACF Plots:
+- The ACF plot shows correlations at different time lags.
+- The PACF plot shows direct correlations at different lags.
+- These plots help in selecting ARIMA model parameters.
+Graph 3 – ARIMA Forecast:
+- The blue line represents training data.
+- The green line represents actual testing data.
+- The red dashed line represents forecasted values.
+- The forecast follows the actual data reasonably closely.
+8. Conclusion
+In this experiment, we performed time series analysis using Python. We studied decomposition, moving averages, exponential smoothing, stationarity testing and ARIMA forecasting. We observed that differencing makes the original time series stationary. The ARIMA model produced a MAPE of 2.48%, showing good forecasting accuracy. Thus, the experiment helped us understand time series patterns and predict future values using statistical methods.
