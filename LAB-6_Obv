@@ -1,0 +1,100 @@
+LAB 6 – Sampling Distributions, Confidence Intervals and Hypothesis Testing
+1. Sampling Distribution
+Input:
+- Population mean (μ) = 50
+- Population standard deviation (σ) = 10
+- Sample sizes = 5, 10, 30, 50, 100
+- Number of simulations = 3000
+Formula:
+\[
+SE=\frac{\sigma}{\sqrt n}
+\]
+Output:
+- For n = 5, Theoretical SE = 4.4721
+- For n = 10, Theoretical SE = 3.1623
+- For n = 30, Theoretical SE = 1.8257
+- For n = 50, Theoretical SE = 1.4142
+- For n = 100, Theoretical SE = 1.0000
+Observations:
+- The standard error decreases as the sample size increases.
+- The simulated standard error is close to the theoretical standard error.
+- Larger sample sizes give more accurate and stable sample means.
+- This demonstrates the Central Limit Theorem.
+2. Confidence Intervals
+Input:
+- Population mean (μ) = 50
+- Standard deviation (σ) = 10
+- Sample size (n) = 100
+Output:
+- Sample mean = 49.3693
+- 90% Confidence Interval = (47.7243, 51.0143)
+- 95% Confidence Interval = (47.4093, 51.3293)
+- 99% Confidence Interval = (46.7933, 51.9453)
+Formula:
+\[
+CI=\bar{x}\pm Z\frac{\sigma}{\sqrt n}
+\]
+Observations:
+- Confidence intervals are used to estimate the population mean.
+- The sample mean is 49.3693, which is close to the actual mean of 50.
+- As the confidence level increases, the interval becomes wider.
+- A higher confidence level gives a wider range for estimating the population mean.
+3. One-Sample Z-Test
+Input:
+- Sample size = 50
+- Assumed population mean = 50
+- Population standard deviation = 10
+- Significance level = 0.05
+Hypotheses:
+- H₀: μ = 50
+- H₁: μ ≠ 50
+Formula:
+\[
+Z=\frac{\bar{x}-\mu_0}{\sigma/\sqrt n}
+\]
+Output:
+- Z-value = 0.4579
+- p-value = 0.6470
+- Decision: FAIL TO REJECT H₀
+Observations:
+- The Z-test checks whether the sample mean is significantly different from the population mean.
+- The p-value is greater than 0.05.
+- Therefore, we fail to reject the null hypothesis.
+- There is insufficient evidence to conclude that the population mean is different from 50.
+4. Z-Test for Proportion
+Input:
+- Total sample size = 200
+- Number of successes = 90
+- Assumed proportion = 0.40
+Hypotheses:
+- H₀: p = 0.40
+- H₁: p ≠ 0.40
+Formula:
+\[
+Z=\frac{\hat p-p_0}{\sqrt{\frac{p_0(1-p_0)}{n}}}
+\]
+Output:
+- Sample proportion = 0.45
+- Z-value = 1.4434
+- p-value = 0.1489
+Observations:
+- The sample proportion is 45%.
+- The calculated p-value is greater than 0.05.
+- Therefore, we fail to reject the null hypothesis.
+- There is insufficient evidence to conclude that the population proportion is different from 40%.
+5. Graph Observations
+Graph 1 – Sampling Distributions:
+- The graph shows sampling distributions for different sample sizes.
+- As sample size increases, the distribution becomes narrower.
+- The sample means are concentrated around the population mean of 50.
+Graph 2 – Z-Test Distribution:
+- The graph shows the standard normal distribution.
+- The red shaded areas represent rejection regions.
+- The calculated Z-value lies within the non-rejection region.
+- Hence, the null hypothesis is not rejected.
+Graph 3 – Standard Error vs Sample Size:
+- The graph shows the relationship between sample size and standard error.
+- As sample size increases, standard error decreases.
+- This indicates that larger samples provide more accurate results.
+6. Conclusion
+In this experiment, we studied sampling distributions, confidence intervals and hypothesis testing using Python. We observed that increasing sample size reduces standard error. We also calculated confidence intervals and performed Z-tests for mean and proportion. Both hypothesis tests resulted in failing to reject the null hypothesis. Thus, the experiment helped us understand important statistical concepts and their practical applications using Python.
