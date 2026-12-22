@@ -1,0 +1,117 @@
+LAB 7 – t-Tests and Chi-Square Tests
+1. One-Sample t-Test
+Input:
+- Sample scores = [72, 68, 75, 80, 65, 70, 78, 74, 69, 73, 77, 71]
+- Assumed population mean (μ₀) = 70
+- Significance level (α) = 0.05
+Hypotheses:
+- H₀: μ = 70
+- H₁: μ ≠ 70
+Output:
+- t-value = 2.1009
+- p-value = 0.0595
+- Degrees of freedom = 11
+- Sample mean = 72.6667
+- Standard deviation = 4.3970
+- Decision: FAIL TO REJECT H₀
+Observations:
+- The test checks whether the sample mean is significantly different from 70.
+- The p-value is greater than 0.05.
+- Therefore, we fail to reject the null hypothesis.
+- There is insufficient evidence that the population mean is different from 70.
+2. Two-Sample t-Test
+Input:
+- Group A = [85, 80, 78, 92, 88, 76, 82, 79, 90, 84]
+- Group B = [78, 75, 70, 85, 80, 72, 77, 73, 83, 76]
+Hypotheses:
+- H₀: Both groups have equal means.
+- H₁: Both groups have different means.
+Output:
+- Mean of Group A = 83.4
+- Mean of Group B = 76.9
+- t-value = 2.8649
+- p-value = 0.0103
+- Decision: REJECT H₀
+Observations:
+- The test compares the average values of two independent groups.
+- Group A has a higher average than Group B.
+- The p-value is less than 0.05.
+- Therefore, there is a significant difference between the two group means.
+3. Paired t-Test
+Input:
+- Before treatment = [140, 138, 145, 150, 142, 148, 135, 155, 143, 137]
+- After treatment = [132, 130, 138, 145, 136, 140, 128, 148, 135, 130]
+Hypotheses:
+- H₀: There is no significant difference before and after treatment.
+- H₁: The values after treatment are lower than before treatment.
+Output:
+- t-value = -22.5780
+- One-tailed p-value = 0.0000
+- Mean difference = -7.1000
+- Decision: REJECT H₀
+Observations:
+- The paired t-test compares values before and after treatment.
+- The average value decreased by 7.1 after treatment.
+- The p-value is extremely small and less than 0.05.
+- Therefore, the treatment shows a statistically significant reduction in the measured values.
+4. Chi-Square Goodness of Fit Test
+Input:
+- Observed dice rolls = [52, 48, 45, 55, 60, 40]
+- Expected frequency for each face = 50
+- Total rolls = 300
+Hypotheses:
+- H₀: The dice is fair.
+- H₁: The dice is not fair.
+Formula:
+\[
+\chi^2=\sum\frac{(O-E)^2}{E}
+\]
+Output:
+- Chi-square value = 5.1600
+- p-value = 0.3967
+- Critical value = 11.0705
+- Decision: FAIL TO REJECT H₀
+Observations:
+- The test checks whether the dice rolls follow an equal distribution.
+- The observed frequencies are slightly different from the expected frequencies.
+- The p-value is greater than 0.05.
+- Therefore, there is insufficient evidence to conclude that the dice is unfair.
+5. Chi-Square Test of Independence
+Input:
+
+- Observed data represents vaccination and infection status.
+\[
+\begin{bmatrix}
+30 & 170\\
+70 & 130
+\end{bmatrix}
+\]
+Hypotheses:
+- H₀: Vaccination and infection are independent.
+- H₁: Vaccination and infection are associated.
+Output:
+- Chi-square value = 20.2800
+- p-value = 0.0000067
+- Degrees of freedom = 1
+- Cramer's V = 0.2252
+- Decision: REJECT H₀
+Observations:
+- The test checks whether vaccination and infection are related.
+- The p-value is less than 0.05.
+- Therefore, there is a statistically significant association between vaccination and infection status in the given data.
+- Cramer's V indicates a relatively small association.
+6. Graph Observations
+Graph 1 – t-Distribution vs Normal Distribution:
+- The graph compares t-distributions with the normal distribution.
+- The t-distribution has heavier tails.
+- As degrees of freedom increase, the t-distribution becomes closer to the normal distribution.
+Graph 2 – Paired t-Test:
+- The graph compares measurements before and after treatment.
+- Most values decrease after treatment.
+- This shows a reduction in the measured values after treatment.
+Graph 3 – Chi-Square Goodness of Fit:
+- The graph compares observed and expected dice frequencies.
+- The observed values are close to the expected value of 50.
+- This supports the result that there is no significant evidence of an unfair dice.
+7. Conclusion
+In this experiment, we performed one-sample, two-sample and paired t-tests, along with chi-square goodness of fit and independence tests using Python. We learned how to compare sample means, test differences and identify relationships between categorical variables. The results showed that some tests rejected the null hypothesis, while others failed to reject it. Thus, the experiment helped us understand statistical hypothesis testing and its practical applications.
